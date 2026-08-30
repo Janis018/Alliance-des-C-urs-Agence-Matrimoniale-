@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alliance des Cœurs | Agence Matrimoniale de Prestige</title>
+    <style>
+        :root {
+            --primary: #1a2a3a;
+            --accent: #c5a059;
+            --light: #faf8f5;
+            --text: #2c3e50;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Georgia', serif;
+        }
+
+        body {
+            background-color: var(--light);
+            color: var(--text);
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: var(--primary);
+            color: white;
+            padding: 3rem 1rem;
+            text-align: center;
+        }
+
+        header h1 {
+            color: var(--accent);
+            font-size: 2.5rem;
+            letter-spacing: 2px;
+            margin-bottom: 0.5rem;
+        }
+
+        header p {
+            font-style: italic;
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 3rem 1.5rem;
+        }
+
+        .hero {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .hero h2 {
+            font-size: 1.8rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            max-width: 700px;
+            margin: 0 auto 2rem auto;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .card {
+            background: white;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            border-top: 3px solid var(--accent);
+            text-align: center;
+        }
+
+        .card h3 {
+            color: var(--primary);
+            margin-bottom: 0.8rem;
+        }
+
+        .cta-section {
+            background-color: var(--primary);
+            color: white;
+            text-align: center;
+            padding: 3rem 1.5rem;
+            border-radius: 8px;
+        }
+
+        .cta-section h3 {
+            color: var(--accent);
+            font-size: 1.6rem;
+            margin-bottom: 1rem;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--accent);
+            color: white;
+            padding: 0.9rem 2rem;
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: bold;
+            margin-top: 1rem;
+            transition: background 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #b08d46;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            font-size: 0.9rem;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>ALLIANCE DES CŒURS</h1>
+        <p>Agence Matrimoniale de Prestige</p>
+    </header>
+
+    <div class="container">
+        <section class="hero">
+            <h2>Créateurs d’Unions d’Exception</h2>
+            <p>Spécialisés dans la recherche d’âmes sœurs authentiques et sérieuses, nous accompagnons avec discrétion et exigence celles et ceux qui aspirent à un amour durable, élégant et profondément sincère.</p>
+        </section>
+
+        <section class="features">
+            <div class="card">
+                <h3>Discrétion Absolue</h3>
+                <p>Vos démarches et données personnelles sont traitées avec la plus haute confidentialité.</p>
+            </div>
+            <div class="card">
+                <h3>Sélection Rigoureuse</h3>
+                <p>Chaque profil est étudié avec soin pour garantir des rencontres de qualité et compatibles.</p>
+            </div>
+            <div class="card">
+                <h3>Accompagnement Sur-Mesure</h3>
+                <p>Un suivi personnalisé tout au long de votre parcours vers la rencontre de votre vie.</p>
+            </div>
+        </section>
+
+        <section class="cta-section">
+            <h3>Prêt(e) à trouver l'alliance digne de vous ?</h3>
+            <p>Contactez notre équipe dès aujourd'hui pour un premier échange confidentiel.</p>
+            <a href="https://wa.me/VOTRE_NUMERO" class="btn">Prendre Rendez-vous</a>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Alliance des Cœurs - Tous droits réservés.</p>
+    </footer>
+
+</body>
+</html>
